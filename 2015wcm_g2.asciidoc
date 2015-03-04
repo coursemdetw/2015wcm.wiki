@@ -16,8 +16,8 @@
 
 40323107
 
-1. about.me：
+1. about.me： http://about.me/home
 
-2. linkedin： https://www.linkedin.com/profile/view?id=403615512&trk=nav_responsive_tab_profile_pic
+2. linkedin： https://www.linkedin.com/home?trk=nav_responsive_tab_home
 
 3. Openshift： http://wordpress-40323107.rhcloud.com/
