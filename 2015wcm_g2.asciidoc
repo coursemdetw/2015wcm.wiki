@@ -10,7 +10,7 @@
 
 1. about.me： http://about.me/40323106
 
-2. linkedin： https://www.linkedin.com/home?trk=nav_responsive_tab_home
+2. linkedin： https://www.linkedin.com/profile/view?id=403615165&trk=nav_responsive_tab_profile
 
 3. Openshift：
 
