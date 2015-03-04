@@ -1,23 +1,23 @@
 40323105
 
-1.
+1. about.me：
 
-2.
+2. linkedin：
 
-3.
+3. Openshift：
 
 40323106
 
-1.
+1. about.me：
 
-2.
+2. linkedin：
 
-3.
+3. Openshift：
 
 40323107
 
-1.
+1. about.me：
 
-2.
+2. linkedin：
 
-3.Openshift：http://wordpress-40323107.rhcloud.com/
+3. Openshift：http://wordpress-40323107.rhcloud.com/
