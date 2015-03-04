@@ -18,6 +18,6 @@
 
 1. about.me：
 
-2. linkedin：
+2. linkedin： https://www.linkedin.com/profile/view?id=403615512&trk=nav_responsive_tab_profile_pic
 
 3. Openshift： http://wordpress-40323107.rhcloud.com/
