@@ -20,4 +20,4 @@
 
 2. linkedin：
 
-3. Openshift：http://wordpress-40323107.rhcloud.com/
+3. Openshift： http://wordpress-40323107.rhcloud.com/
