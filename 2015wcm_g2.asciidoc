@@ -24,8 +24,8 @@
 
 40339230
 
-1. about.me：
+1. about.me： http://about.me/40339230
 
-2. linkedin： 
+2. linkedin： https://www.linkedin.com/hp/?dnr=-HFnxEoDUXDr5spC0HCjZEzsuXEr2nW2DpiN&trk=nav_responsive_tab_home
 
-3. Openshift：
+3. Openshift： http://wordpress-40339230.rhcloud.com/
