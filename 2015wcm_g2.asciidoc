@@ -16,7 +16,7 @@
 
 3. Openshift： https://wordpress-40323106.rhcloud.com/
 
-4. Github ：
+4. Github ： https://github.com/dora40323106
 
 40323107 (組長)
 
